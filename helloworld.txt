@@ -1,0 +1,3 @@
+#ls es para listar los componentes de un file
+#cd es para ingresar a un directorio o file
+# comandos GIT
