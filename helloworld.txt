@@ -2,3 +2,5 @@
 #cd es para ingresar a un directorio o file
 # comandos GIT
 argentina francia inglaterra españa
+francia inglaterra
+francia
